@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Una sorpresa para ti ✨</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&family=Playfair+Display:ital,wght@0,600;1,600&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg-glow bg-glow-1"></div>
+  <div class="bg-glow bg-glow-2"></div>
+  <canvas id="confetti-canvas" aria-hidden="true"></canvas>
+
+  <main class="container">
+    <section class="card" id="card">
+      <!-- Paso 0: Pantalla inicial -->
+      <div class="step active" id="step-0">
+        <div class="badge">Sorpresa sorpresota</div>
+        <h1 class="title">Apachura el botón</h1>
+        <button class="btn btn-primary" id="btn-start" type="button">
+          <span>Apachurame</span>
+        </button>
+      </div>
+
+      <!-- Paso 1: Primera imagen + texto + segundo botón -->
+      <div class="step" id="step-1" hidden>
+        <div class="image-frame">
+          <img id="img-1" src="images/sorpresa1.jpg" alt="Primera sorpresa" />
+        </div>
+        <p class="message" id="text-1"></p>
+        <button class="btn btn-secondary" id="btn-next" type="button">
+          <span>Tambien apachurame</span>
+        </button>
+      </div>
+
+      <!-- Paso 2: Segunda imagen + texto + tercer botón -->
+      <div class="step" id="step-2" hidden>
+        <div class="image-frame">
+          <img id="img-2" src="images/sorpresa2.jpg" alt="Segunda sorpresa" />
+        </div>
+        <p class="message" id="text-2"></p>
+        <button class="btn btn-secondary" id="btn-next-2" type="button">
+          <span>Otra más</span>
+        </button>
+      </div>
+
+      <!-- Paso 3: Tercera imagen + texto + botón hacia la frase final -->
+      <div class="step" id="step-3" hidden>
+        <div class="image-frame image-frame--tall">
+          <img id="img-3" src="images/sorpresa3.jpg" alt="Tercera sorpresa" />
+        </div>
+        <p class="message" id="text-3"></p>
+        <button class="btn btn-secondary" id="btn-next-3" type="button">
+          <span>Último botón</span>
+        </button>
+      </div>
+
+      <!-- Paso 4: Card con frase y fin -->
+      <div class="step" id="step-4" hidden>
+        <div class="quote-card">
+          <span class="quote-mark" aria-hidden="true">“</span>
+          <p class="quote-text" id="text-4"></p>
+          <span class="quote-end" id="end-4"></span>
+        </div>
+        <button class="btn btn-ghost" id="btn-replay" type="button">
+          Volver a ver ↻
+        </button>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
