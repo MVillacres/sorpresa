@@ -4,7 +4,7 @@
 const SURPRISE_CONTENT = {
   step1: {
     image: "images/sorpresa1.jpg",
-    text: "Me imagino asi te tienes que ver en el espejo, toda bien pinche hermosa"
+    text: "Me imagino asi te tienes que ver en el espejo, toda bien pinche hermosa Scarleth"
   },
   step2: {
     image: "images/sorpresa2.jpg"
